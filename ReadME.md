@@ -22,5 +22,10 @@
 [Introducing Data Science: Big data, machine learning, and more, using Python tools](https://www.safaribooksonline.com/library/view/introducing-data-science/9781633430037/)
 
 [Chapter 3. Machine learning ](https://www.safaribooksonline.com/library/view/introducing-data-science/9781633430037/kindle_split_011.html)
+***
+[Spark Cookbook](https://www.safaribooksonline.com/library/view/spark-cookbook/9781783987061/)
+
+Has simple ML examples as well
+***
 
 
