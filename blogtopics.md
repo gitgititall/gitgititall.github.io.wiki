@@ -1,4 +1,6 @@
 -	AWS Lambda
+-	Evolution of Data Strategy
+-	Cloud - thoughts
 -	DevOps in the cloud
 -	Importance of metadata for Big Data
 -	Data Lakes
