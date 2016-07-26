@@ -1,0 +1,13 @@
+-	AWS Lambda
+-	DevOps in the cloud
+-	Importance of metadata for Big Data
+-	Data Lakes
+-	Machine Learning
+-	Streaming with Kafka
+-	Blockchain
+-	Mobile (EMM + Courdova)
+-	Apache Hive
+-	Big Data ML ideas
+-	Spark Data Frames
+-	Docker
+-	Bootstrapping and Permutations
