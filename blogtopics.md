@@ -1,9 +1,10 @@
 -	AWS Lambda
--	Evolution of Data Strategy
+-	Evolution of Enterprise Data Strategy
 -	Cloud - thoughts
 -	DevOps in the cloud
 -	Importance of metadata for Big Data
 -	Data Lakes
+-	Data Lakes - deja vu? what is new vs. databases and datawarehouses?
 -	Machine Learning
 -	Streaming with Kafka
 -	Blockchain
