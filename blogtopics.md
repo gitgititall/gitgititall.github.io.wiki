@@ -20,7 +20,7 @@
 -	Spark Shuffle
 -	Metadata - Big Data
 
-ML
+## ML
 -	Machine Learning
 -	Blockchain
 -	Big Data ML ideas
@@ -28,14 +28,14 @@ ML
 -	Big Data Analytics incl. Streaming
 -	Algorithmic Business
 
-DevOps 
+## DevOps 
 -	Docker
 
-Fintech
+## Fintech
 -	Blockchain - See Goldman arcticle
 -	FINTECH - http://comms.fst.net.au/VHJo0008SA0P200Oj5paWQ0
 
-Digital Transformation
+## Digital Transformation
 -	SMAC - End of Privacy
 -	Digital Transformation (My model | Retail )
 -	Roboadvisors
