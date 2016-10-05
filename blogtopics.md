@@ -39,3 +39,40 @@
 -	SMAC - End of Privacy
 -	Digital Transformation (My model | Retail )
 -	Roboadvisors
+
+---------------------------------------------
+The unreasonable effectiveness of Neural Networks
+
+{{Hook / Intro}}
+
+==NN==
+NN Paper - unreasonable effectiveness of NN
+History and types
+intro and back prop
+comeback
+TensorFlow and introduce Google
+ 
+==Services usage==
+Photos
+YouTube
+Translate
+Search
+Gmail
+Speech Recognition (?)
+
+{{PARA}} For all their effectiveness, neural nets are often criticized for being “black boxes” that cannot be interpreted. What this means is that it is not possible to examine the network and intuitively understand or verbally explain its working. 
+
+Given the complex nature of …space . GLOBAL MAXIMA CONVEX SURFACE of Logistic Regression OVERFITTING 
+unlike the decision tree of a CART model {{link}}, for example.  This makes it harder to “trust” the network.   …. CART works well in massive ensembles … WHAT about GRADBOOST?
+large trees are hard to interpret ✖ Often prediction performance is poor
+
+All models suffer from data … transferability problems … 
+
+Links: 
+http://www.kdnuggets.com/2015/04/model-interpretability-neural-networks-deep-learning.html
+The Mythos of Model Interpretability https://arxiv.org/pdf/1606.03490v2.pdf
+
+http://alexminnaar.com/deep-learning-basics-neural-networks-backpropagation-and-stochastic-gradient-descent.html
+
+Useful for GCAD:
+http://jessica2.msri.org/attachments/10778/10778-boost.pdf
